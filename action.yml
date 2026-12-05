@@ -1,6 +1,9 @@
 name: "LLM Security Guardian"
 description: "Semantic SAST scanner for OWASP Top 10 for LLM Applications"
-
+branding:
+  icon: 'shield'
+  color: 'blue'
+  
 inputs:
   target:
     description: "Directory or file to scan when not scanning PR diff only"
