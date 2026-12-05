@@ -1,0 +1,46 @@
+{
+  "threshold": 0.6,
+  "classes": [
+    "LLM01",
+    "LLM02",
+    "LLM03",
+    "LLM04",
+    "LLM05",
+    "LLM06",
+    "LLM07",
+    "LLM08",
+    "LLM09",
+    "LLM10",
+    "SAFE"
+  ],
+  "encoder": "microsoft/graphcodebert-base",
+  "model_name": "model5_graphcodebert_pca_svm_rbf",
+  "benchmark_variant": "graphcodebert_pca_svm_rbf",
+  "benchmark": {
+    "graphcodebert_svm_rbf": {
+      "accuracy": 0.7076,
+      "macro_f1": 0.5266,
+      "train_seconds": 0.888,
+      "predict_seconds": 0.048,
+      "model_bytes": 3940355,
+      "interpretability": "medium: calibrated class probabilities"
+    },
+    "graphcodebert_pca_svm_rbf": {
+      "accuracy": 0.7373,
+      "macro_f1": 0.538,
+      "train_seconds": 0.528,
+      "predict_seconds": 0.184,
+      "model_bytes": 2144661,
+      "interpretability": "high: reduced dimensions, probability scores and PCA components"
+    },
+    "graphcodebert_ensemble": {
+      "accuracy": 0.7246,
+      "macro_f1": 0.5215,
+      "train_seconds": 1.341,
+      "predict_seconds": 0.049,
+      "model_bytes": 3975801,
+      "interpretability": "medium: calibrated class probabilities and ensemble"
+    }
+  },
+  "risk_detection_f1_at_selected_threshold": 1.0
+}

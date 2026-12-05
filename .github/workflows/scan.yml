@@ -1,0 +1,24 @@
+name: LLM Security Guardian
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  llm-security-scan:
+    name: LLM Security Scan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Run LLM Security Guardian
+        uses: ./
+        with:
+          exclude_regex: '^(Legacy/|App/Legacy/|App/Testing/|App/Dataset/|App/TrainingScripts/|App/Pres/|App/Prompts/|App/cli/)'

@@ -1,0 +1,20 @@
+{
+  "threshold": 0.6,
+  "context": 1,
+  "classes": [
+    "LLM01",
+    "LLM02",
+    "LLM03",
+    "LLM04",
+    "LLM05",
+    "LLM06",
+    "LLM07",
+    "LLM08",
+    "LLM09",
+    "LLM10",
+    "SAFE"
+  ],
+  "selected_variant": "v4_augmented_ensemble",
+  "best_C": 5.0,
+  "dataset": "Dataset/master_dataset_hf.json"
+}

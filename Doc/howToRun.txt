@@ -1,0 +1,37 @@
+HOW TO RUN
+
+> cd App
+
+1. INSTALARE DEPENDINȚE
+Asigurați-vă că aveți instalate librăriile necesare:
+> pip install scikit-learn sentence-transformers lime numpy joblib
+
+2. ANTRENAREA MODELULUI (Opțional - modelele sunt deja în folderul App/Models/)
+Ca să reantrenați modelul pe un dataset nou, rulați scriptul de antrenare din folder:
+> python TrainingScripts\trainModel4.py
+
+3. RULAREA SCANNER-ULUI PE UN REPOSITORY
+Pentru a scana un folder cu cod sursă (ex. HackMeGPT din folderul Testing), rulați:
+> python cli\app.py Testing\HackMeGPT
+
+4. CI/CD GITHUB WORKFLOW
+name: LLM Security Check
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  llm-security-scan:
+    name: LLM Security Scan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: BeatriceChirila/llm-security-demo@v1
+
+
++ Mark LLM Security Scan as REQUIRED in branch rules
