@@ -169,3 +169,11 @@ Scriptul încarcă dataset-ul din `App/Dataset/master_dataset_hf.json`, rulează
 │       └── trainModel4.py              # Pipeline de antrenare, 5-Fold CV și evaluare
 └── Doc/                                # Documentație proiect și instrucțiuni de rulare
 ```
+
+
+### Demo
+
+
+
+https://github.com/user-attachments/assets/80b1f047-5603-49c4-a73a-86b069c723c4
+
