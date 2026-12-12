@@ -7,6 +7,8 @@
 **Live Demo & Reusable Action:** https://github.com/BeatriceChirila/llm-security-guardian.git
 
 ---
+### Demo
+https://github.com/user-attachments/assets/80b1f047-5603-49c4-a73a-86b069c723c4
 
 ### Problema
 Odată cu adoptarea masivă a aplicațiilor bazate pe LLM-uri, securitatea acestora a devenit o prioritate critică. Instrumentele clasice de analiză statică (SAST bazat pe reguli/regex) eșuează adesea în înțelegerea contextului semantic al integrărilor AI, lăsând breșe de securitate.
@@ -175,5 +177,4 @@ Scriptul încarcă dataset-ul din `App/Dataset/master_dataset_hf.json`, rulează
 
 
 
-https://github.com/user-attachments/assets/80b1f047-5603-49c4-a73a-86b069c723c4
 
